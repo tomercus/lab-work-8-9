@@ -1,8 +1,5 @@
 # Laboratory Work: Data Analysis Using Python Libraries (варіант 9)
 
-Tamirlan Gutiev Timurovich, CS-54eng. Викладач: Парфененко Юлія Вікторівна.
-Предмет: Програмування мовою Python.
-
 ## Запуск (Python 3.10+, потрібен інтернет під час першого запуску)
 
     python -m venv .venv
