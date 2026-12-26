@@ -1,0 +1,71 @@
+Студент: Tamirlan Gutiev Timurovich, CS-54eng, варіант 9 | task1
+
+--- Перші 5 рядків ---
+   country country_code  year  population
+Azerbaijan          AZE  1960     3894500
+Azerbaijan          AZE  1961     4045750
+Azerbaijan          AZE  1962     4168150
+Azerbaijan          AZE  1963     4293550
+Azerbaijan          AZE  1964     4439250
+
+--- Останні 5 рядків ---
+   country country_code  year  population
+Azerbaijan          AZE  2021    10137750
+Azerbaijan          AZE  2022    10141756
+Azerbaijan          AZE  2023    10153958
+Azerbaijan          AZE  2024    10202830
+Azerbaijan          AZE  2025    10246996
+
+Кількість рядків: 66, стовпців: 4
+
+--- Типи даних ---
+country           str
+country_code      str
+year            int64
+population      int64
+dtype: object
+
+--- Пропущені значення ---
+country         0
+country_code    0
+year            0
+population      0
+dtype: int64
+
+--- Фільтрація: роки з 2015 ---
+   country country_code  year  population   change  change_percent  decade
+Azerbaijan          AZE  2015     9649341 114262.0           1.198    2010
+Azerbaijan          AZE  2016     9757812 108471.0           1.124    2010
+Azerbaijan          AZE  2017     9854033  96221.0           0.986    2010
+Azerbaijan          AZE  2018     9939771  85738.0           0.870    2010
+Azerbaijan          AZE  2019    10024283  84512.0           0.850    2010
+Azerbaijan          AZE  2020    10093121  68838.0           0.687    2020
+Azerbaijan          AZE  2021    10137750  44629.0           0.442    2020
+Azerbaijan          AZE  2022    10141756   4006.0           0.040    2020
+Azerbaijan          AZE  2023    10153958  12202.0           0.120    2020
+Azerbaijan          AZE  2024    10202830  48872.0           0.481    2020
+Azerbaijan          AZE  2025    10246996  44166.0           0.433    2020
+
+--- Сортування: 5 найбільших відносних приростів ---
+   country country_code  year  population   change  change_percent  decade
+Azerbaijan          AZE  1961     4045750 151250.0           3.884    1960
+Azerbaijan          AZE  1964     4439250 145700.0           3.393    1960
+Azerbaijan          AZE  1965     4574650 135400.0           3.050    1960
+Azerbaijan          AZE  1962     4168150 122400.0           3.025    1960
+Azerbaijan          AZE  1963     4293550 125400.0           3.009    1960
+
+--- Групування за десятиліттями ---
+        years  mean_population  min_population  max_population  total_change  mean_change_percent
+decade                                                                                           
+1960       10       4496780.00         3894500         5063300     1168800.0                 2.96
+1970       10       5632810.00         5172050         6071300     1008000.0                 1.83
+1980       10       6617040.00         6160500         7076550     1005250.0                 1.54
+1990       10       7610175.00         7175200         7982750      906200.0                 1.21
+2000       10       8404069.30         8048600         8947243      964493.0                 1.15
+2010       10       9570031.80         9054332        10024283     1077040.0                 1.14
+2020        6      10162735.17        10093121        10246996      222713.0                 0.37
+
+За 1960-2025 рр. населення змінилося з 3,894,500 до 10,246,996 осіб (163.1%).
+
+Висновок: населення зросло на 163.1%. Найбільший відносний приріст був у 1961 р. (3.88%), найменший - у 2022 р. (0.04%).
+Оброблені дані збережено: azerbaijan_population_analyzed.csv
